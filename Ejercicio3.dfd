@@ -1,0 +1,67 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+51
+"Calcula las soluciones de una ecuacion cuadratica"
+5
+1
+7
+a, b, c
+6
+1
+1
+d
+21
+(b * b) - (4 * a * c)
+7
+1
+1
+5
+d > 0
+6
+2
+2
+x1
+26
+((-b) + sqrt(d)) / (2 * a)
+2
+x2
+26
+((-b) - sqrt(d)) / (2 * a)
+4
+1
+12
+"x1 = " , x1
+4
+1
+12
+"x2 = " , x2
+13
+7
+0
+1
+6
+d = 0 
+4
+1
+19
+"No hay soluciones"
+13
+6
+1
+1
+x
+14
+(-b) / (2 * a)
+4
+1
+33
+"su única solución es x1 = " , x 
+13
+13
+1
